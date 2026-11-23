@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "game": {
+    "name": "King of Fighters '97, The",
+    "id": "SLPM-86084",
+    "boot_exe": "SLPM_860.84"
+  },
+  "marketing": {
+    "description": "",
+    "publisher": "",
+    "year": "",
+    "region": "Japan",
+    "players": 2
+  },
+  "rom_identity": {
+    "cue_name": "King of Fighters '97, The (Japan).cue",
+    "bin_name": "King of Fighters '97, The (Japan).bin",
+    "track_counts": [
+      1
+    ],
+    "require_cue": true,
+    "data_track": {
+      "size": 418540752,
+      "md5": "c51060bbaf3adb027f0a81fea271cbcb",
+      "sha1": "9e81c3bbd1b60571d4c6ab37c58abc97a35b77e2",
+      "crc32": "9a29d4db"
+    },
+    "disc_fp": "c18080499e299b8431d34c6ed06d823e58cb9df8267851e1000baa1d3cadfa9c"
+  },
+  "exe": {
+    "load_address": "0x80010000",
+    "entry_pc": "0x80034AD0",
+    "text_size": "0x00092000",
+    "stack_base": "0x801FFFF0"
+  },
+  "seeds": {
+    "count": 703,
+    "source": "boot_exe_jal"
+  },
+  "warnings": [
+    "cue has only 1 TRACK — Track-01-only dumps fail multi-track netplay/catalog gates; prefer a full Redump cue."
+  ],
+  "notes": [
+    "entry_pc/load_address/text_size/stack_base taken from PS-X EXE header.",
+    "seeds are first-pass boot-EXE JAL targets (+ entry); expect to grow as overlays / runtime paths are discovered.",
+    "required_disc_fp is psxrecomp-toc-v1 (matches runtime DiscIdentity)."
+  ]
+}

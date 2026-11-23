@@ -1,0 +1,59 @@
+# Autofilled by tools/new_project_layout/probe_disc.py from your legal dump.
+# Review before shipping. Runtime quirks / overlay seeds still need hand work.
+
+[game]
+name = "King of Fighters '97, The"
+id = "SLPM-86084"
+players = 2
+exe = "disc/SLPM_860.84"
+disc = "disc/King of Fighters '97, The (Japan).cue"
+discs = ["disc/King of Fighters '97, The (Japan).cue"]
+disc_serials = ["SLPM-86084"]
+load_address = "0x80010000"
+entry_pc = "0x80034AD0"
+text_size = "0x00092000"
+stack_base = "0x801FFFF0"
+
+# Digests are for data Track 01 (first BINARY FILE / TRACK 01).
+[prepare_disc]
+out_dir = "disc"
+bin_name = "King of Fighters '97, The (Japan).bin"
+cue_name = "King of Fighters '97, The (Japan).cue"
+boot_exe = "SLPM_860.84"
+known_sizes = [418540752]
+known_md5 = [
+  "c51060bbaf3adb027f0a81fea271cbcb",
+]
+known_sha1 = [
+  "9e81c3bbd1b60571d4c6ab37c58abc97a35b77e2",
+]
+known_crc32 = [
+  "9a29d4db",
+]
+
+[recompiler]
+bios_config = "psxrecomp/bios/SCPH5500.toml"
+seeds = "seeds/ghidra_funcs.txt"
+out_dir = "generated"
+strict = true
+
+[runtime]
+openbios = false
+bios_hle = false
+window_title = "King of Fighters '97, The Recompiled"
+memcard_dir = "saves"
+overlay_cache = true
+
+[video]
+renderer = "opengl"
+aspect_ratio = "4:3"
+
+[controller]
+default_mode = "digital"
+
+# Online mount gate: digests + track count + optional TOC fingerprint
+# (see docs/NETPLAY.md).
+[netplay]
+require_cue = true
+required_tracks = 1
+required_disc_fp = "c18080499e299b8431d34c6ed06d823e58cb9df8267851e1000baa1d3cadfa9c"

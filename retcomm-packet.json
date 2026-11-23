@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "king-of-fighters-97-the-psx",
+  "name": "King of Fighters '97, The",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "king-of-fighters-97-the-recomp",
+  "rom_identity": {
+    "crc32": [
+      "9a29d4db"
+    ],
+    "md5": [
+      "c51060bbaf3adb027f0a81fea271cbcb"
+    ],
+    "sha1": [
+      "9e81c3bbd1b60571d4c6ab37c58abc97a35b77e2"
+    ],
+    "disc_serials": [
+      "SLPM-86084"
+    ],
+    "sizes": [
+      418540752
+    ],
+    "filenames": [
+      "King of Fighters '97, The (Japan).cue",
+      "King of Fighters '97, The (Japan).bin"
+    ],
+    "track_counts": [
+      1
+    ],
+    "disc_fps": [
+      "c18080499e299b8431d34c6ed06d823e58cb9df8267851e1000baa1d3cadfa9c"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH5500.BIN",
+    "profile": "SCPH5500",
+    "crc32": [
+      "ff3eeb8c"
+    ],
+    "md5": [
+      "8dd7d5296a650fac7319bce665a6a53c"
+    ],
+    "sha1": [
+      "b05def971d8ec59f346f2d9ac21fb742e3eb6917"
+    ],
+    "sha256": [
+      "9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH5500.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/king-of-fighters-97-the-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "king-of-fighters-97-the-*-windows-x64.zip",
+      "linux-x64": "king-of-fighters-97-the-*-linux-x64.zip",
+      "macos-arm64": "king-of-fighters-97-the-*-macos-arm64.zip",
+      "macos-x64": "king-of-fighters-97-the-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "king_of_fighters_97_the.exe",
+    "linux": "king_of_fighters_97_the",
+    "macos": "king_of_fighters_97_the"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/king-of-fighters-97-the-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}
